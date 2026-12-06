@@ -42,7 +42,7 @@ public class LoginStepDef {
     }
     @Then("User clicks on Create Account button")
     public void user_clicks_on_create_account_button() {
-       // page.clickOnCreateAccountButton();
+        page.clickOnCreateAccountButton();
     }
 
     //Login into Account -------------------------------------------------------------------------
