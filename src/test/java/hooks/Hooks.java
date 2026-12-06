@@ -18,7 +18,7 @@ public class Hooks {
 
     @After
     public void closeDriver(){
-       // DriverFactory.quitDriver();
+        DriverFactory.quitDriver();
     }
 
     @AfterStep
